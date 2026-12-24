@@ -1,0 +1,62 @@
+{
+  "pdf": "examples/sample-output/main.pdf",
+  "log": "examples/sample-output/main.log",
+  "route": "cumcm",
+  "counts": {
+    "PASS": 6,
+    "WARN": 2,
+    "FAIL": 1
+  },
+  "results": [
+    {
+      "level": "PASS",
+      "name": "pdf-pages",
+      "detail": "13 page(s)"
+    },
+    {
+      "level": "PASS",
+      "name": "question-marks",
+      "detail": "no '??' in PDF text"
+    },
+    {
+      "level": "PASS",
+      "name": "replacement-char",
+      "detail": "no replacement characters"
+    },
+    {
+      "level": "PASS",
+      "name": "private-use-chars",
+      "detail": "none（已忽略数学延拓字体 CMEX 等 PUA，页 [4, 5]）"
+    },
+    {
+      "level": "WARN",
+      "name": "near-blank-pages",
+      "detail": "near-blank page(s): [12]"
+    },
+    {
+      "level": "FAIL",
+      "name": "template-placeholders",
+      "detail": "模板/待补占位文字仍在 PDF：摘要待补占位（第 [1] 页）；附录A清单说明占位（第 [13] 页）；附录A示例条目（第 [13] 页）；附录B代码占位（第 [13] 页）"
+    },
+    {
+      "level": "PASS",
+      "name": "undefined-refs",
+      "detail": "none in log"
+    },
+    {
+      "level": "PASS",
+      "name": "missing-chars",
+      "detail": "none in log"
+    },
+    {
+      "level": "WARN",
+      "name": "overfull-hbox",
+      "detail": "1 unique warning(s); e.g. Overfull \\hbox (496.4609pt too wide) in paragraph at lines 16--16"
+    }
+  ],
+  "suggestions": [
+    "模板占位未替换：按 Word 原稿替换/删除摘要、附录清单与代码、参考文献占位文字后重编复检。",
+    "overfull hbox：长公式/长表格/不可断文件名常见；用 \\emergencystretch、调整列宽、\\fn{} 或允许断行。",
+    "近空白页：检查是否多打了 \\clearpage 或 \\include；用 \\input 组织章节。"
+  ]
+}

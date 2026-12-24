@@ -1,0 +1,83 @@
+% !TeX root = ../main.tex
+% 草稿：由 build_draft.py 自动生成，需按 draft_report.md 校对
+
+\section{Model Ⅰ : …. ( For Problem 1)}
+
+\subsection{Population forecast}
+
+According to the China’s population from 2000-2013(Data table 1), establish a model to predict China’s population in the year 2025, at the same time, draw the graph with the curve of the data.
+
+\subsubsection{……}
+
+According to the China’s population from 2000-2013(Data table 1), establish a model to predict China’s population in the year 2025, at the same time, draw the graph with the curve of the data.
+
+\begin{table}[htbp]
+  \centering
+  \caption{The region population statistics data}
+  \label{tab:tab2}
+  \begin{tabular}{lccccccc}
+    \hline
+    Year & 1990 & 1991 & 1992 & 1993 & 1994 & 1995 & 1996 \\
+    Population & 11.43 & 11.58 & 11.72 & 11.85 & 11.99 & 12.11 & 12.24 \\
+    Year & 1997 & 1998 & 1999 & 2000 & 2001 & 2002 & 2003 \\
+    Population & 12.36 & 12.48 & 12.59 & 12.67 & 12.76 & 12.85 & 12.92 \\
+    Year & 2004 & 2005 & 2006 & 2007 & 2008 & 2009 & 2010 \\
+    Population & 13.00 & 13.08 & 13.14 & 13.21 & 13.28 & 13.35 & 13.41 \\
+    \hline
+  \end{tabular}
+\end{table}
+
+According to Table 1, the present situation of China's population, population growth rate $r_0-sx_m=0$is the number $r(x)=r_0\left(1-\frac{x}{x_m}\right)$ of linear reduction function.
+
+By the above relation can get
+
+\begin{equation}
+  r(x)=r_0\left(1-\frac{x}{x_m}\right)
+  \label{eq:eq1}
+\end{equation}
+
+By Equation (1), we have ......
+
+Take the type brought into exponential growth model in the equation. And use the initial condition: $x_{2}$,we can obtain
+
+\begin{equation}
+  \left\{ \begin{array}{c} \frac{dx}{dt}=r_{0}\left(1-\frac{x}{x_{m}}\right)x \\ x(2000)=12.6743 \end{array} \right\}
+  \label{eq:eq2}
+\end{equation}
+
+where
+
+\begin{equation}
+  x(t)=\frac{x_{m}}{1+\left(\frac{10000x_{m}}{126743}-1\right)e^{-r(t-2000)}}
+  \label{eq:eq3}
+\end{equation}
+
+We can use the existing data fitting. Can get (Program see appendix)
+
+\begin{table}[htbp]
+  \centering
+  \begin{tabular}{lccccccc}
+    \hline
+    Year & 1990 & 1991 & 1992 & 1993 & 1994 & 1995 &  \\
+    Population & 11.43 & 11.58 & 11.72 & 11.85 & 11.99 & 12.11 &  \\
+    Year & 1997 & 1998 & 1999 & 2000 & 2001 & 2002 &  \\
+    Population & 12.36 & 12.48 & 12.59 & 12.67 & 12.76 & 12.85 &  \\
+    Year & 2004 & 2005 & 2006 & 2007 & 2008 & 2009 &  \\
+    Population & 13.00 & 13.08 & 13.14 & 13.21 & 13.28 & 13.35 &  \\
+     &  &  &  &  &  &  &  \\
+    \hline
+  \end{tabular}
+\end{table}
+
+$x_{m}=492.4923$, $r=$-0.005947121
+
+It can predict the population in 2025 :$x(2025)=1.46456$(billion)
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.80\linewidth]{figures/draft/fig1_1.png}
+  \caption{1990-2025 Population growth model block}
+  \label{fig:fig1}
+\end{figure}
+
+From the block growth model fitting rendering (See Fig. 1) we can see the model of China's population data fitting very well, and block growth model more objectively reflect the population growth rule, basically all the fitting curve, the fitting effect is good, especially the later data very anastomosis so this model to forecast the future population is very suitable, the result is more accurate, for future prediction than exponential growth model is more superior.
