@@ -1,6 +1,8 @@
-# mathmodel-latex · Word 数学建模论文 → 竞赛 LaTeX 工程
+# mathmodel-latex · WorkBuddy 付费 Skill
 
-> 把 `.docx` 数学建模论文转成**可编译、可逐条对账**的国赛 / 美赛 LaTeX 工程。公式不丢变量，占位不靠猜。
+> 一个安装在 **WorkBuddy** 中的技能：把 `.docx` 数学建模论文转成**可编译、可逐条对账**的国赛 / 美赛 LaTeX 工程。公式不丢变量，占位不靠猜。
+>
+> 不是独立软件、不是网页服务，也不是公开源码仓库——购买后在 WorkBuddy 里用自然语言触发；本仓库仅作展示与示例。
 
 ![30 秒流程演示](examples/demo.gif)
 
@@ -48,10 +50,10 @@
 
 ## 定价与获取
 
-- **¥10 一次性买断**，无订阅、无按次计费。
-- 渠道：**WorkBuddy 开放平台**（在 WorkBuddy 技能面板搜索「mathmodel-latex」，或使用后台生成的资产分享链接）。
+- **¥10 一次性买断 WorkBuddy 付费 Skill**，无订阅、无按次计费。
+- 渠道：**WorkBuddy 开放平台**（购买后在技能面板添加「mathmodel-latex」，或使用后台生成的资产分享链接）。
   - <!-- 上架后替换为实际分享链接：https://www.workbuddy.cn/share/asset?shareCode=...&sig=... -->
-- 购买的是使用权，不是源码所有权；核心实现不公开。
+- 购买的是 Skill 使用权，不是源码所有权；核心实现不公开，本仓库不含可安装的 skill 文件。
 
 ## 本机 LaTeX 环境（仅当你要自己编译 PDF）
 
