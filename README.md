@@ -1,6 +1,6 @@
 # mathmodel-latex · WorkBuddy 付费 Skill
 
-> 一个安装在 **WorkBuddy** 中的技能：把 `.docx` 数学建模论文转成**可编译、可逐条对账**的国赛 / 美赛 LaTeX 工程。公式不丢变量，占位不靠猜。
+> 一个安装在 **WorkBuddy** 中的技能：把 `.docx` 数学建模论文转成**可编译、可逐条对账**的竞赛 LaTeX 工程（内置国赛 CUMCM、美赛 MCM/ICM、研究生数学建模 GMCM、统计建模 NSMC、MathorCup 五套模板）。公式不丢变量，占位不靠猜。
 >
 > 不是独立软件、不是网页服务，也不是公开源码仓库——购买后在 WorkBuddy 里用自然语言触发；本仓库仅作展示与示例。
 
@@ -8,7 +8,7 @@
 
 ## 适合谁
 
-- 论文已在 Word 排完，需要迁移到 `cumcmthesis-latex` 或 `mcmthesis` 模板交 LaTeX 与 PDF。
+- 论文已在 Word 排完，需要迁移到 `cumcmthesis-latex`（国赛）、`mcmthesis`（美赛）、`gmcmthesis`（研究生）、`nsmc`（统计建模）或 `MMCStyle`（MathorCup）模板交 LaTeX 与 PDF。
 - 论文含 MathType OLE / Word 原生公式、并排图、自动编号表、交叉引用；普通直转丢变量或出双编号。
 - 不愿一次性交整篇 Word，而是分次给内容、按指定章节逐步落位并复验。
 - 需要统一术语强调，并要求保留逐条复核证据。
@@ -81,8 +81,8 @@ tinytex::tlmgr_repo(url = "https://mirrors.tuna.tsinghua.edu.cn/CTAN/")
 
 ## 触发方式（在 WorkBuddy 里这样说）
 
-- 「把这篇 Word 数学建模论文按国赛/美赛 LaTeX 模板排版」
-- 「数学建模论文转 LaTeX」「用 cumcmthesis-latex 排版」「mcmthesis 排版」
+- 「把这篇 Word 数学建模论文按国赛/美赛/研究生/统计建模/MathorCup LaTeX 模板排版」
+- 「数学建模论文转 LaTeX」「用 cumcmthesis-latex、mcmthesis、gmcmthesis、nsmc 或 MMCStyle 排版」
 - 「把摘要单独排一页」「把 AI 使用详情转成 LaTeX」「把支撑材料清单/附录代码排进论文」
 - 「只给我第 3.2 节补这一段」「给少量术语统一加粗」
 
